@@ -1,67 +1,166 @@
-# Victor Antonio Machado
+<div align="center">
+
+<img src="https://avatars.githubusercontent.com/u/298915658?v=4&s=140" width="140" alt="VictorMachado" />
+
+# VictorMachado
+
+`Software Engineering & AI | Building Intelligent Systems, Automation & Digital Products`
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=900&center=true&vCenter=true&width=640&height=48&color=58a6ff&background=0d1117&lines=Building+intelligent+systems%3B+Automating+the+boring+stuff%3B+Learning+by+shipping%3B+Curious+by+nature" alt="Typing animation" />
+
+[![Followers](https://img.shields.io/github/followers/EngDev-Victor?style=for-the-badge&logo=github&color=58a6ff&labelColor=0d1117)](https://github.com/EngDev-Victor?tab=followers)
+[![Stars](https://img.shields.io/github/stars/EngDev-Victor?style=for-the-badge&logo=github&color=ffd33d&labelColor=0d1117)](https://github.com/EngDev-Victor?tab=stargazers)
+[![Status](https://img.shields.io/badge/status-building%20in%20public-2da44e?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/EngDev-Victor/EngDev-Victor/actions)
+
+**👇 Click any panel below to explore**
+
+</div>
+
+<details open>
+<summary><b>👋 About me</b></summary>
+
+<br>
+
+Hi, I'm **Victor** (`EngDev-Victor`) — a software engineering student and Jovem Aprendiz who likes understanding how things work and turning ideas into real projects, one at a time.
+
+I learn by building, testing, breaking, and adjusting. Lately I've been exploring **cybersecurity, reverse engineering, systems programming, backend, AI, and game development** — always looking for ways to connect different areas and ship something useful.
+
+> *"It is in the pursuit of knowledge that we become more human."*
+
+</details>
+
+<br>
+
+<details>
+<summary><b>🧭 Choose your path — click to expand</b></summary>
+
+<br>
+
+<details>
+<summary><b>💼 Featured projects</b></summary>
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [sigsif-importador-aves](https://github.com/EngDev-Victor/sigsif-importador-aves) | Chrome/Edge extension that automates poultry diagnosis entry on the SIGSIF slaughter map from pasted text. | `JavaScript` |
+| [agora](https://github.com/EngDev-Victor/agora) | Ágora — PWA for reading and studying with progress synced to Supabase. | `JavaScript` |
+| [skolla-gestao-escolar](https://github.com/EngDev-Victor/skolla-gestao-escolar) | SKOLLA — web-based school management system: contracts, enrollments, and manager dashboard. | `TypeScript` |
+| [Skriv](https://github.com/EngDev-Victor/Skriv) | Audio transcription and writing app for studying and note-taking. | `Python` |
+| [the-missing-move](https://github.com/EngDev-Victor/the-missing-move) | Local bullet chess trainer for Chess.com focused on reviewing recurring mistakes. | `JavaScript` |
+| [kairo-assistant](https://github.com/EngDev-Victor/kairo-assistant) | Personal assistant experiment for entertainment — an idea kept for the future. | `JavaScript` |
+
+</details>
+
+<br>
+
+<details>
+<summary><b>🛠️ Stack & tools</b></summary>
+
+<br>
 
 <p align="center">
-  <em>Curioso por natureza, aprendendo e construindo uma coisa de cada vez.</em>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-Estudos%20e%20projetos-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Rust-Em%20aprendizado-000000?logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Linux-Explorando-FCC624?logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
-## Sobre mim
+**Also working with:** `Express` · `Vite` · `Tailwind CSS` · `SQLite` · `Electron` · `Git`
 
-Sou estudante do 3º ano do Ensino Médio e Jovem Aprendiz. Gosto de entender como as coisas funcionam e transformar ideias em projetos, mesmo quando ainda estou aprendendo o caminho.
+</details>
 
-No momento, estou explorando cibersegurança, engenharia reversa, programação de sistemas, backend, inteligência artificial e desenvolvimento de jogos. Ainda estou descobrindo quais áreas quero aprofundar no longo prazo.
+<br>
 
-Aprendo construindo, testando, errando e ajustando.
+<details>
+<summary><b>🔬 Currently exploring</b></summary>
 
-> Criatividade transforma ideias em realidade.
+<br>
 
-## Projetos em destaque
+- 🛡️ **Cybersecurity & reverse engineering** — understanding systems from the inside out
+- ⚙️ **Systems programming** — Rust, Linux, how software really runs
+- 🤖 **AI & automation** — intelligent systems, agents, and removing repetitive work
+- 🎮 **Game development & 3D** — creative projects and interactive worlds
 
-### [SIGSIF Importador de Aves](https://github.com/VictorHUBy/sigsif-importador-aves)
-Extensão para Chrome e Edge que automatiza uma tarefa repetitiva de lançamento de diagnósticos a partir de texto. Um projeto criado para resolver um problema prático.
-**Tecnologias:** JavaScript, extensões de navegador, DOM.
+</details>
 
-### [REA — Engenharia Reversa](https://github.com/VictorHUBy/rea-engenharia-reversa)
-Guia multilíngue sobre engenharia reversa com ferramentas e agentes de IA. Organiza referências, explica conceitos e discute possibilidades e limitações.
-**Temas:** engenharia reversa, Ghidra, IA.
+<br>
 
-### [BackEND — API de livros](https://github.com/VictorHUBy/BackEND)
-Repositório de estudos de JavaScript e backend, com uma API REST para operações com livros e empréstimos.
-**Tecnologias:** Node.js, Express, JavaScript.
+<details>
+<summary><b>🎲 Interactive: what are you in the mood for?</b></summary>
 
-### [Kairo — assistente digital](https://github.com/VictorHUBy/assistent-kairo)
-Projeto em desenvolvimento de um companheiro digital para desktop, pensado para combinar conversa, memória e uma personalidade própria.
-**Tecnologias planejadas:** React, TypeScript, Electron, Node.js e SQLite.
+<br>
 
-### [Oficina de Bicicletas](https://github.com/VictorHUBy/Oficina)
-Aplicação de estudo com React para cadastrar e acompanhar ordens de serviço, marcar trabalhos como concluídos e visualizar valores em aberto.
-**Tecnologias:** React, JavaScript, Vite.
+Pick a vibe — click one to reveal what I'd build next:
 
-## Outros projetos e estudos
+<details><summary>⚡ Automate something real</summary>
 
-- [WebAula](https://github.com/VictorHUBy/WebAula) — prática com React, componentes, estado e renderização de listas.
-- [Jarvis — assistente virtual](https://github.com/VictorHUBy/Jarvis-projeto-Incompleto-) — experimento em Python, atualmente incompleto.
-- **TCG Nyxen** — jogo de cartas autoral em desenvolvimento, com regras, personagens, criaturas e universo próprio.
+→ [sigsif-importador-aves](https://github.com/EngDev-Victor/sigsif-importador-aves): turn a boring manual task into a one-click browser extension.
 
-## Tecnologias
+</details>
 
-**Já utilizei em projetos e estudos**
-- JavaScript, Node.js, React, HTML, CSS, Python e Git.
+<details><summary>📚 Build a study product</summary>
 
-**Estudando e explorando**
-- Rust, Linux, cibersegurança, engenharia reversa, programação de sistemas e inteligência artificial.
+→ [agora](https://github.com/EngDev-Victor/agora) × [Skriv](https://github.com/EngDev-Victor/Skriv): reading, transcribing, and keeping progress in one place.
 
-Também me interesso por modelagem 3D, automação e criação de jogos. Gosto de aprender conectando áreas diferentes e colocando ideias em prática.
+</details>
 
----
+<details><summary>🤖 Experiment with AI agents</summary>
 
-É na busca pelo saber que nos tornamos mais humanos.
+→ [kairo-assistant](https://github.com/EngDev-Victor/kairo-assistant) + free-tier APIs: a companion with memory, personality, and real tools.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VictorHUBy&label=VISITAS&color=35C759&style=flat" alt="Contador de visitas do perfil" />
-</p>
+</details>
+
+<details><summary>♟️ Learn through a game</summary>
+
+→ [the-missing-move](https://github.com/EngDev-Victor/the-missing-move): practice bullet chess by reviewing the mistakes that actually repeat.
+
+</details>
+
+</details>
+
+<br>
+
+<details>
+<summary><b>📊 Live GitHub stats (auto-updated daily)</b></summary>
+
+<br>
+
+<div align="center">
+  <img src="assets/live-stats.svg" alt="Live GitHub stats for EngDev-Victor" width="640" />
+</div>
+
+<sub>Generated by a GitHub Action in this repo — no external service required.</sub>
+
+</details>
+
+</details>
+
+<br>
+
+<details>
+<summary><b>🎁 Easter egg — click me</b></summary>
+
+<br>
+
+You found it 🎉 Thanks for exploring instead of just scrolling past.
+
+Fun fact: this README runs **zero JavaScript** — all the interactivity is plain HTML `<details>` panels, plus a daily GitHub Action that redraws the stats card. If you're a curious builder too, feel free to open an issue or say hi on [GitHub](https://github.com/EngDev-Victor).
+
+</details>
+
+<br>
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-EngDev--Victor-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EngDev-Victor)
+[![Achievements](https://img.shields.io/badge/Achievements-YOLO-ffd33d?style=for-the-badge&logo=github&logoColor=black)](https://github.com/EngDev-Victor?tab=achievements)
+
+<sub>Built with curiosity, `<details>` tags, and a daily GitHub Action · 2026</sub>
+
+</div>
